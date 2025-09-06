@@ -1,0 +1,26 @@
+{
+  "Supervised Learning": [
+    {
+      "q": "Which algorithm is typically used for binary classification?",
+      "options": ["Linear Regression", "Logistic Regression", "k-Means", "PCA"],
+      "answer": "Logistic Regression",
+      "explanation": "Logistic Regression outputs class probabilities and is commonly used for binary classification."
+    }
+  ],
+  "Unsupervised Learning": [
+    {
+      "q": "Which algorithm is used for clustering?",
+      "options": ["k-Means", "Logistic Regression", "Linear Regression", "Decision Tree"],
+      "answer": "k-Means",
+      "explanation": "k-Means groups similar points into clusters based on distance."
+    }
+  ],
+  "Reinforcement Learning": [
+    {
+      "q": "Which approach is used for sequential decision making with rewards?",
+      "options": ["Supervised Learning", "Reinforcement Learning", "Unsupervised Learning", "Regression"],
+      "answer": "Reinforcement Learning",
+      "explanation": "Reinforcement Learning optimizes policies based on rewards from the environment."
+    }
+  ]
+}

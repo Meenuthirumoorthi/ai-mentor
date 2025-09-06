@@ -1,0 +1,5 @@
+[
+  { "company": "Google", "role": "AI Intern", "duration": "3 months", "link": "https://google.com/jobs" },
+  { "company": "Microsoft", "role": "ML Intern", "duration": "6 months", "link": "https://microsoft.com/jobs" },
+  { "company": "OpenAI", "role": "ML Research Intern", "duration": "3 months", "link": "https://openai.com/careers" }
+]

@@ -1,0 +1,17 @@
+{
+  "Supervised Learning": {
+    "overview": "Learn a function from labeled (X,y) data.",
+    "algorithms": ["Linear Regression", "Logistic Regression", "SVM", "Decision Trees", "Random Forest", "XGBoost", "k-NN"],
+    "use_cases": ["Spam detection", "Credit risk", "Medical diagnosis"]
+  },
+  "Unsupervised Learning": {
+    "overview": "Find patterns/structure in unlabeled data.",
+    "algorithms": ["k-Means", "DBSCAN", "Agglomerative Clustering", "PCA", "t-SNE", "Autoencoders"],
+    "use_cases": ["Customer segmentation", "Anomaly detection", "Dimensionality reduction"]
+  },
+  "Reinforcement Learning": {
+    "overview": "Agent learns actions to maximize cumulative reward.",
+    "algorithms": ["Q-Learning", "SARSA", "DQN", "Policy Gradient", "PPO"],
+    "use_cases": ["Robotics", "Game playing", "Scheduling"]
+  }
+}

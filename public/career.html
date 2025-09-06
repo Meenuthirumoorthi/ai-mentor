@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Career Guidance</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; background: #f4f4f9; }
+    .sidebar { width: 220px; background: linear-gradient(#276fcd); color: #fff; min-height: 100vh; padding: 20px; }
+    .sidebar h2 { text-align: center; }
+    .sidebar ul { list-style: none; padding: 0; }
+    .sidebar ul li { margin: 15px 0; }
+    .sidebar ul li a { color: #fff; text-decoration: none; }
+    .sidebar ul li.active a { font-weight: bold; text-decoration: underline; }
+    .main-content { flex: 1; padding: 20px; }
+    header h1 { margin-bottom: 5px; }
+    header p { color: #555; }
+    .card { background: #fff; padding: 15px; margin: 15px 0; border-radius: 10px; box-shadow: 0 3px 6px rgba(0,0,0,0.1); }
+    .card h3 { margin-top: 0; }
+    .card ul { padding-left: 20px; }
+    .card ul li { margin: 5px 0; }
+    .card a { color: #007bff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>AI Mentor</h2>
+    <ul>
+      <li><a href="index.html">🏠 Dashboard</a></li>
+      <li><a href="academic.html">📚 Academic Assistant</a></li>
+      <li class="active"><a href="career.html">💼 Career Guidance</a></li>
+      <li><a href="department.html">📢 Department Info</a></li>
+      <li><a href="chatbot.html">🤖 Chatbot</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <header>
+      <h1>Career Guidance</h1>
+      <p>Find project ideas, internships, and career advice for AI/ML students.</p>
+    </header>
+
+    <div class="card" id="internships-card">
+      <h3>Internships</h3>
+      <ul id="internship-list">
+        <li>Loading internships...</li>
+      </ul>
+    </div>
+
+    <div class="card" id="projects-card">
+      <h3>Project Ideas</h3>
+      <ul id="projects-list">
+        <li>Loading project ideas...</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    // Fetch Internships
+    fetch("/api/internships")
+      .then(res => res.json())
+      .then(data => {
+        const list = document.getElementById("internship-list");
+        list.innerHTML = "";
+        if (data.length === 0) {
+          list.innerHTML = "<li>No internships available currently.</li>";
+        } else {
+          data.forEach(intern => {
+            let li = document.createElement("li");
+            li.innerHTML = `<b>${intern.company}</b> - ${intern.role} (${intern.duration}) 
+            <a href="${intern.link}" target="_blank">Apply</a>`;
+            list.appendChild(li);
+          });
+        }
+      })
+      .catch(err => {
+        console.error("❌ Internship Fetch Error:", err);
+        document.getElementById("internship-list").innerHTML = "<li>Failed to load internships.</li>";
+      });
+
+    // Fetch Project Ideas (fixed endpoint)
+    fetch("/api/projects")
+      .then(res => res.json())
+      .then(data => {
+        const list = document.getElementById("projects-list");
+        list.innerHTML = "";
+        if (data.length === 0) {
+          list.innerHTML = "<li>No project ideas available currently.</li>";
+        } else {
+          data.forEach(proj => {
+            let li = document.createElement("li");
+            li.innerHTML = `<b>${proj.title}</b> - Skills: ${proj.skills.join(", ")}`;
+            list.appendChild(li);
+          });
+        }
+      })
+      .catch(err => {
+        console.error("❌ Project Ideas Error:", err);
+        document.getElementById("projects-list").innerHTML = "<li>Failed to load project ideas.</li>";
+      });
+  </script>
+</body>
+</html>

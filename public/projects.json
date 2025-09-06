@@ -1,0 +1,5 @@
+[
+  { "title": "AI Chatbot", "skills": ["Python", "NLP"] },
+  { "title": "ML Stock Predictor", "skills": ["Python", "ML"] },
+  { "title": "Image Classifier", "skills": ["Python", "TensorFlow", "CNN"] }
+]

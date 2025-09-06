@@ -1,0 +1,70 @@
+{
+  "Unit 1": {
+    "title": "Environment, Ecosystems and Biodiversity",
+    "topics": {
+      "Environment": "The environment includes everything around us—air, water, land, plants, animals, and human beings. It is important because it provides resources for survival. Scope includes studying natural systems and human impact. Public awareness helps people make sustainable choices, such as reducing plastic use.",
+      "Ecosystem": "An ecosystem is a community of living organisms (plants, animals, microbes) interacting with each other and their non-living environment (air, water, soil). Producers (plants) make food, consumers (animals) eat plants or other animals, and decomposers (fungi, bacteria) recycle nutrients back to the soil. Example: A pond ecosystem has algae (producers), fish (consumers), and fungi (decomposers).",
+      "Food Chains": "A food chain is the sequence of who eats whom in an ecosystem. Example: Grass → Grasshopper → Frog → Snake → Eagle. Food webs are interconnected food chains. Ecological pyramids show energy flow, usually decreasing at higher levels.",
+      "Ecosystem Types": "Examples: Forest ecosystem (rich biodiversity, trees as producers), Grassland (grasses, herbivores like deer), Desert (cacti, camels), Aquatic (ponds, lakes, oceans). Each has unique climate and organisms.",
+      "Biodiversity": "Biodiversity means variety of life on Earth. It exists at three levels: genetic diversity (differences within species, e.g., rice varieties), species diversity (different species like tigers, elephants, birds), and ecosystem diversity (forests, deserts, oceans).",
+      "Biodiversity Value": "Biodiversity is valuable in many ways: Consumptive (food, medicine), Productive (timber, honey), Social (cultural traditions), Ethical (duty to protect life), Aesthetic (beauty of nature), Option value (future potential use). Example: Neem tree provides medicine, wood, and ecological balance.",
+      "Biodiversity in India": "India is a mega-diverse country with rich biodiversity in forests, rivers, mountains, and coasts. Examples include Sundarbans mangroves, Himalayas, and Western Ghats. Global biodiversity hotspots in India: Himalaya, Indo-Burma, Indo-Malayan region, and Nicobar Islands.",
+      "Threats to Biodiversity": "Biodiversity faces threats like habitat destruction (deforestation), poaching of wildlife (illegal hunting of tigers, elephants), and man-animal conflicts (leopards attacking livestock).",
+      "Conservation": "Conservation can be in-situ (protecting animals in their natural habitat, e.g., National Parks, Sanctuaries) or ex-situ (protecting outside their habitat, e.g., zoos, seed banks). Example: Kaziranga National Park protects one-horned rhinoceroses."
+    }
+  },
+  "Unit 2": {
+    "title": "Environmental Pollution",
+    "topics": {
+      "Pollution Definition": "Pollution means introduction of harmful substances into the environment, making it unsafe for humans, plants, and animals.",
+      "Air Pollution": "Caused by vehicles, industries, burning fossil fuels. Effects: respiratory problems, acid rain, global warming. Control: use of CNG vehicles, afforestation, air filters in factories.",
+      "Water Pollution": "Caused by sewage, industrial effluents, plastics. Effects: spread of diseases like cholera, loss of aquatic life. Control: sewage treatment plants, banning plastics.",
+      "Soil Pollution": "Caused by pesticides, chemicals, industrial waste. Effects: reduced soil fertility, food contamination. Control: organic farming, proper waste disposal.",
+      "Marine Pollution": "Oil spills, dumping of plastics and waste into seas. Effects: death of fish, destruction of coral reefs. Control: strict laws, waste treatment.",
+      "Noise Pollution": "Sources: vehicles, factories, loudspeakers. Effects: hearing loss, stress, hypertension. Control: noise limits, planting trees as barriers.",
+      "Thermal Pollution": "Hot water from industries and power plants dumped into rivers/lakes. Effects: reduces oxygen in water, harms fish. Control: cooling towers, recycling water.",
+      "Nuclear Hazards": "Accidents in nuclear plants release radiation (Chernobyl, Fukushima). Effects: cancer, genetic mutations. Control: strict safety measures.",
+      "Solid Waste Management": "Waste from households, markets, industries. Improper disposal causes diseases. Role of individuals: reduce, reuse, recycle. Example: composting kitchen waste.",
+      "Disaster Management": "Floods, earthquakes, cyclones, landslides disrupt life. Example: 2004 Indian Ocean Tsunami. Management includes early warning systems, disaster relief teams, and community training."
+    }
+  },
+  "Unit 3": {
+    "title": "Natural Resources",
+    "topics": {
+      "Forest Resources": "Deforestation for timber, mining, and dams causes soil erosion and displacement of tribal people. Example: Silent Valley project controversy.",
+      "Water Resources": "Overuse leads to droughts and conflicts. Dams provide electricity but also displace communities. Example: Narmada Dam issues.",
+      "Mineral Resources": "Mining provides resources like coal, iron, but causes deforestation and pollution. Example: Sand mining in rivers destroys habitats.",
+      "Food Resources": "Agriculture meets human needs but modern farming uses fertilizers and pesticides, which harm soil and water. Example: Punjab Green Revolution increased food but degraded land.",
+      "Energy Resources": "Fossil fuels are polluting and limited. Alternatives: solar, wind, hydropower. Example: India’s solar parks in Rajasthan.",
+      "Land Resources": "Land degradation due to overgrazing, soil erosion, deforestation. Example: Desertification in Rajasthan.",
+      "Role of Individual": "Individuals can save resources by conserving water, reducing electricity use, tree planting.",
+      "Sustainable Lifestyle": "Using resources carefully for future generations. Example: Using bicycles instead of cars reduces fuel consumption.",
+      "Field Study": "Students can document local rivers, forests, or hills, learning about their biodiversity and threats."
+    }
+  },
+  "Unit 4": {
+    "title": "Social Issues and the Environment",
+    "topics": {
+      "Sustainable Development": "Balancing development with environmental care. Example: Using renewable energy instead of fossil fuels.",
+      "Urban Problems": "Cities face traffic, waste, and energy shortages. Example: Delhi’s air pollution crisis.",
+      "Water Conservation": "Techniques like rainwater harvesting and watershed management help save water.",
+      "Resettlement": "Dams or projects often displace people. Example: Narmada Bachao Andolan highlighted rehabilitation issues.",
+      "Environmental Ethics": "Humans have a moral duty to protect nature. Example: Chipko Movement where villagers hugged trees to stop cutting.",
+      "Climate Change": "Global warming due to greenhouse gases causes melting ice, rising sea levels. Acid rain damages monuments like Taj Mahal. Ozone depletion leads to skin cancer.",
+      "Environment Protection Act": "Laws like EPA 1986, Wildlife Protection Act 1972, Forest Conservation Act 1980 regulate pollution and protect biodiversity.",
+      "NGOs": "Non-Governmental Organizations like WWF, Greenpeace create awareness and help enforce environmental laws."
+    }
+  },
+  "Unit 5": {
+    "title": "Human Population and the Environment",
+    "topics": {
+      "Population Growth": "Population increases strain resources. Example: India has over 1.4 billion people, creating demand for food and housing.",
+      "Population Explosion": "Rapid rise in population causes unemployment, poverty. Family welfare programs like family planning help reduce growth.",
+      "Human Health": "Environment affects health. Polluted air causes asthma; dirty water spreads cholera.",
+      "Human Rights": "Everyone has the right to clean air, safe drinking water, and healthy living conditions.",
+      "HIV/AIDS": "A serious disease affecting immunity. Awareness programs help prevent spread. Women and children need extra care.",
+      "Information Technology": "IT helps in monitoring environment (satellite data, pollution monitoring) and in healthcare (telemedicine).",
+      "Case Studies": "Examples: Bhopal Gas Tragedy (1984), Chernobyl nuclear accident (1986), Kerala floods (2018)."
+    }
+  }
+}

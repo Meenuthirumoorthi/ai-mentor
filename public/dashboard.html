@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Mentor Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: #276fcd;
+      color: #fff;
+      height: 100vh;
+      position: fixed;
+      top: 0; left: 0;
+      padding: 20px;
+    }
+    .sidebar h2 {
+      margin: 0 0 20px;
+      font-size: 20px;
+    }
+    .sidebar ul { list-style: none; padding: 0; }
+    .sidebar ul li { margin: 15px 0; }
+    .sidebar ul li a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 15px;
+      display: block;
+      padding: 8px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .sidebar ul li.active a,
+    .sidebar ul li a:hover {
+      background: #1d2537;
+      color: #fff;
+    }
+
+    /* Main */
+    .main-content {
+      margin-left: 240px;
+      padding: 30px;
+    }
+
+    /* Welcome */
+    .welcome-box {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .welcome-box h1 { margin: 0 0 10px; font-size: 26px; }
+    .welcome-box p { margin: 0; font-size: 16px; color: #555; }
+
+    /* Quote */
+    .quote-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .quote-box h3 { margin: 0 0 10px; font-size: 18px; }
+    .quote-box p { margin: 0; font-size: 15px; font-style: italic; color: #444; }
+
+    /* Game */
+    .game-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .game-box h3 { margin: 0 0 10px; }
+    .game-btn {
+      padding: 10px 20px;
+      background: #2f3a56;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 5px;
+      font-size: 14px;
+    }
+    .game-btn:hover { background: #1d2537; }
+    #game-result {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>AI Mentor</h2>
+    <ul>
+      <li class="active"><a href="index.html">Dashboard</a></li>
+      <li><a href="academic.html">Academic Assistant</a></li>
+      <li><a href="career.html">Career Guidance</a></li>
+      <li><a href="department.html">Department Info</a></li>
+      <li><a href="chatbot.html">Chatbot</a></li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main-content">
+    <!-- Welcome -->
+    <div class="welcome-box">
+      <h1>Welcome to Your AI Mentor Dashboard</h1>
+      <p>Here’s a space to keep you motivated and refreshed while you learn and grow 🚀</p>
+    </div>
+
+    <!-- Quote -->
+    <div class="quote-box">
+      <h3>💡 Mentor Tip of the Day</h3>
+      <p id="quote-text">Loading...</p>
+    </div>
+
+    <!-- Simple Game -->
+    <div class="game-box">
+      <h3>🎮 Play Rock-Paper-Scissors</h3>
+      <button class="game-btn" onclick="playGame('rock')">Rock</button>
+      <button class="game-btn" onclick="playGame('paper')">Paper</button>
+      <button class="game-btn" onclick="playGame('scissors')">Scissors</button>
+      <p id="game-result">Make your move!</p>
+    </div>
+  </div>
+
+  <script>
+    // Quotes
+    const quotes = [
+      "Learning AI is like teaching a computer to dream.",
+      "Don’t just use AI, create AI.",
+      "Every dataset hides a story, be the storyteller.",
+      "Small models today, big innovations tomorrow."
+    ];
+    document.getElementById("quote-text").textContent =
+      quotes[Math.floor(Math.random() * quotes.length)];
+
+    // Rock Paper Scissors Game
+    function playGame(userChoice) {
+      const choices = ["rock", "paper", "scissors"];
+      const aiChoice = choices[Math.floor(Math.random() * 3)];
+      let result = "";
+
+      if (userChoice === aiChoice) {
+        result = `It's a tie! Both chose ${userChoice}.`;
+      } else if (
+        (userChoice === "rock" && aiChoice === "scissors") ||
+        (userChoice === "paper" && aiChoice === "rock") ||
+        (userChoice === "scissors" && aiChoice === "paper")
+      ) {
+        result = `You win! ${userChoice} beats ${aiChoice}.`;
+      } else {
+        result = `You lose! ${aiChoice} beats ${userChoice}.`;
+      }
+
+      document.getElementById("game-result").textContent = result;
+    }
+  </script>
+</body>
+</html>

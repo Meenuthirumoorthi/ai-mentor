@@ -1,0 +1,56 @@
+[
+  {
+    "subject": "CN",
+    "name": "Ms.M.Narmatha",
+    "designation": "AP / AI&ML",
+    "type": "Theory + Lab"
+  },
+  {
+    "subject": "NLP",
+    "name": "Ms.PeryachiSelvi",
+    "designation": "AP / AI&ML",
+    "type": "Theory + Lab"
+  },
+  {
+    "subject": "FCV",
+    "name": "Mrs.T.A.Benazir",
+    "designation": "AP / AI&ML",
+    "type": "Theory + Lab"
+  },
+  {
+    "subject": "MLOPS",
+    "name": "Mr.Madhan",
+    "designation": "AP / AI&ML",
+    "type": "Theory"
+  },
+  {
+    "subject": "SE",
+    "name": "Mrs.N.Gayathri",
+    "designation": "AP / AI&ML",
+    "type": "Theory"
+  },
+  {
+    "subject": "EVS",
+    "name": "Mrs.M.Nithya",
+    "designation": "AP / EEE",
+    "type": "Theory"
+  },
+  {
+    "subject": "VERBAL",
+    "name": "Mr.Sakthi",
+    "designation": "AP / CDC",
+    "type": "Skill Development"
+  },
+  {
+    "subject": "QUANTZ",
+    "name": "Mr.Sakthi",
+    "designation": "AP / CDC",
+    "type": "Skill Development"
+  },
+  {
+    "subject": "PROBLEM SOLVING",
+    "name": "Mrs.Hemalatha",
+    "designation": "HOD / AI&ML",
+    "type": "Skill Development"
+  }
+]

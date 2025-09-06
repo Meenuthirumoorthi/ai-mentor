@@ -1,0 +1,22 @@
+{
+  "class": "III AI & ML - A",
+  "academic_year": "2025-2026",
+  "periods": [
+    { "period": 1, "time": "8:30-9:15" },
+    { "period": 2, "time": "9:15-10:00" },
+    { "period": 3, "time": "10:00-10:45" },
+    { "period": 4, "time": "11:05-11:50" },
+    { "period": 5, "time": "11:50-12:35" },
+    { "period": 6, "time": "1:20-2:05" },
+    { "period": 7, "time": "2:05-2:50" },
+    { "period": 8, "time": "3:05-3:50" },
+    { "period": 9, "time": "3:50-4:35" }
+  ],
+  "timetable": {
+    "Monday":    ["CN_A", "NLP_A", "NLP LAB", "NLP LAB", "NLP LAB", "EVS", "PROBLEM SOLVING", "SE_A", "CN_A"],
+    "Tuesday":   ["EVS", "MLOPS_A", "MLOPS_A", "SE_A", "FCV_A", "PROBLEM SOLVING", "PROBLEM SOLVING", "CN_A", "NLP_A"],
+    "Wednesday": ["FCV_A", "SE_A", "CN_A","EVS", "MLOPS_A", "QUANTZ", "CV LAB", "CV LAB","CV LAB"],
+    "Thursday":  ["SE_A", "NLP_A", "NLP_A", "CN_A", "MLOPS_A","EVS", "FCV_A", "FCV_A", "SE_A"],
+    "Friday":    ["MLOPS_A", "EVS", "CN LAB", "CN LAB", "CN LAB","VERBAL", "VERBAL", "FCV_A", "NLP_A"]
+  }
+}

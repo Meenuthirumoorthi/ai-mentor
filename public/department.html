@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Department Info</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8f9fa; margin:0; padding:20px; }
+    h1 { text-align:center; margin-bottom:20px; }
+    .card { background:#fff; border-radius:12px; padding:20px; margin-bottom:20px; box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+    table { width:100%; border-collapse:collapse; margin-top:10px; }
+    table th, table td { border:1px solid #ddd; padding:8px; text-align:center; font-size:14px; }
+    table th { background:#007bff; color:#fff; }
+    .lab { background:#ffeeba; font-weight:bold; color:#d35400; }
+  </style>
+</head>
+<body>
+  <h1>Department Information</h1>
+
+  <div class="card">
+    <h2>Faculty Members 👩‍🏫</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Name</th>
+          <th>Designation</th>
+          <th>Type</th>
+        </tr>
+      </thead>
+      <tbody id="faculty-table">
+        <tr><td colspan="4">Loading faculty information...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Timetable 🗓️</h2>
+    <table>
+      <thead id="timetable-head">
+        <tr><td colspan="8">Loading timetable...</td></tr>
+      </thead>
+      <tbody id="timetable-body"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Notices 📢</h2>
+    <div id="notice-list">Loading notices...</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

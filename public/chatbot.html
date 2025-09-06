@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chatbot Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>AI Mentor</h2>
+    <ul>
+      <li><a href="index.html">🏠 Dashboard</a></li>
+      <li><a href="academic.html">📚 Academic Assistant</a></li>
+      <li><a href="career.html">💼 Career Guidance</a></li>
+      <li><a href="department.html">📢 Department Info</a></li>
+      <li class="active"><a href="chatbot.html">🤖 Chatbot</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <header>
+      <h1>Chatbot Assistant</h1>
+      <p>Ask me anything about AI/ML concepts, department info, or career guidance.</p>
+    </header>
+
+    <!-- Chatbot UI -->
+    <div class="chatbot-section">
+      <h3>🤖 Your AI Mentor</h3>
+      <div class="chat-window" id="chat-window">
+        <div class="message bot">Hello! I’m here to help you. Type your question below 👇</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="user-input" placeholder="Type your question...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
